@@ -10,6 +10,10 @@
       "description": "Berechnen Sie Ihre Schengen-Tage nach der 90/180-Regel online – ohne Anmeldung, ohne Installation. Ein- und Ausreisedaten eintragen und die genutzten sowie die verbleibenden Tage für jedes Datum sehen, ob vergangen oder künftig. Ihre Reisen bleiben in Ihrem Browser.",
       "og_description": "Berechnen Sie Ihre Schengen-Tage nach der 90/180-Regel online – ohne Anmeldung, ohne Installation. Aufenthalte eintragen und die verbleibenden Tage für jedes Datum sehen. Ihre Reisen bleiben in Ihrem Browser.",
       "app_name": "Kostenloser Online-Schengen-Rechner"
+    },
+    "ees": {
+      "title": "Wie viele Schengen-Tage bleiben Ihnen laut EES? So prüfen Sie es",
+      "description": "So prüfen Sie Ihre verbleibenden Schengen-Tage im Einreise-/Ausreisesystem (EES) auf der offiziellen EU-Website: welche Angaben Sie brauchen, welche Reisen zählen und wie Sie die nächste Reise planen."
     }
   },
   "common": {
@@ -18,6 +22,7 @@
     "btn_apple_soon": "Laden im",
     "footer_contact": "Support kontaktieren",
     "footer_privacy": "Datenschutzerklärung",
+    "ees_link": "Ihre Tage auf der EU-Website (EES) prüfen →",
     "footer_terms": "Nutzungsbedingungen",
     "dash_header": "Ihre verfügbaren Aufenthaltstage",
     "days_left_lbl": "Übrig",
@@ -157,6 +162,30 @@
     "cta_subtitle": "Die kostenlose mobile App zählt dieselben 90/180-Tage automatisch – mit Erinnerungen, Familienprofilen und vollständigem Offline-Modus.",
     "cta_home_link": "Mehr über die App – Funktionen, Bewertungen und ein Video-Tutorial"
   },
+  "ees": {
+    "nav_calc": "Rechner",
+    "nav_app": "Mobile App",
+    "nav_ees": "EES-Prüfung",
+    "page_title": "Wie viele Schengen-Tage haben Sie laut EES noch?",
+    "page_sub": "EES ist das EU-System, das Ein- und Ausreisen erfasst und die Stempel im Reisepass ersetzt. Ihre verbleibenden Tage können Sie auf der offiziellen EU-Website prüfen.",
+    "check_title": "So prüfen Sie es",
+    "check_1": "Halten Sie den Reisepass bereit, mit dem Sie die Grenze überquert haben.",
+    "check_2": "Öffnen Sie die offizielle EU-Seite und geben Sie Art und Nummer des Dokuments, das Ausstellungsland und Ihr Reiseziel ein.",
+    "check_3": "Wenn Sie möchten, ergänzen Sie Ein- und Ausreisedatum. Ohne diese Angaben verwendet die Website den heutigen Tag.",
+    "btn_official": "EU-Website öffnen",
+    "check_note": "Ihre Passdaten geben Sie nur auf der EU-Website ein. Wir sehen sie nicht.",
+    "counts_title": "Was die EU-Website zählt",
+    "counts_desc": "Nur Reisen, die am 10. April 2026 oder später begonnen haben.",
+    "not_title": "Wer nicht im EES erfasst wird",
+    "not_1": "Staatsangehörige der EU-Länder, Islands, Liechtensteins, Norwegens und der Schweiz.",
+    "not_2": "Personen mit einem Aufenthaltstitel oder einem Visum für den längerfristigen Aufenthalt eines Landes, das EES nutzt.",
+    "plan_title": "Planen Sie die nächste Reise?",
+    "plan_desc": "Der Rechner zeigt die verbleibenden Tage für jeden künftigen Tag. Tragen Sie vergangene und geplante Reisen ein, und er zählt die Tage nach der 90/180-Regel.",
+    "btn_calc": "Meine Tage berechnen",
+    "cta_title": "Ihre Reisen immer zur Hand",
+    "cta_subtitle": "Die kostenlose mobile App zählt dieselben 90/180-Tage automatisch – mit Erinnerungen, Familienprofilen und vollständigem Offline-Modus.",
+    "cta_home_link": "Mehr über die App – Funktionen, Bewertungen und ein Video-Tutorial"
+  },
   "calc": {
     "months": ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"],
     "weekdays": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"],
@@ -185,7 +214,13 @@
       "err_both_dates": "Beide Daten sind erforderlich!",
       "err_end_before_start": "Das Ausreisedatum darf nicht vor dem Einreisedatum liegen!",
       "confirm_delete": "Möchten Sie diesen Aufenthalt wirklich löschen?",
-      "remaining_title": "Verbleibende Tage: {n}"
+      "remaining_title": "Verbleibende Tage: {n}",
+      "link_title": "Reisen aus dem Link",
+      "link_desc": "Sie sind noch nicht gespeichert. Ihre eigenen Reisen in diesem Browser wurden nicht verändert.",
+      "link_save": "Zu meinen speichern",
+      "link_close": "Meine anzeigen",
+      "link_error_title": "Der Link konnte nicht gelesen werden",
+      "link_error_desc": "Prüfen Sie diesen Teil: „{part}“. Daten müssen das Format JJJJ-MM-TT haben, die Ausreise darf nicht vor der Einreise liegen."
     }
   }
 }

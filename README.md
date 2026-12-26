@@ -107,11 +107,12 @@ A: Absolutely. Our calculator engine uses strict calendar-inclusive logic, ensur
 
 ## 🛠 How the Pages Are Built
 
-`index.html`, `schengen-calculator.html`, the language folders (`de/`, `es/`, `ja/`, `pl/`, `ru/`, `sr/`, `tr/`, `uk/`, `zh/` — the ten languages of the app, English at the root) and `sitemap.xml` are **generated** — edit their sources, not them.
+`index.html`, `schengen-calculator.html`, `ees-days-left.html`, the language folders (`de/`, `es/`, `ja/`, `pl/`, `ru/`, `sr/`, `tr/`, `uk/`, `zh/` — the ten languages of the app, English at the root) and `sitemap.xml` are **generated** — edit their sources, not them.
 
 *   `src/pages/*.html` — the templates. Their text *is* the English version.
 *   `src/i18n/<code>.json` — every other language: `meta` (title and description per page), `common` and one section per page (texts by `data-i18n` key), `calc` (the calculator widget). `en.json` holds only the widget's English texts.
 *   In `calc`, a counted text has the forms its language needs: English `trips_one` / `trips_other`, Polish, Russian and Ukrainian also `trips_few` (1 podróż, 2 podróże, 5 podróży) — the widget picks the form by the browser's plural rules for the page's language, and a missing form reads `_other`. `monthYear` sets the calendar's heading where the year comes first (`{year}年{month}`).
+*   Trips in the address: `schengen-calculator.html#trips=ENTRY_EXIT,ENTRY_EXIT&date=DAY` (dates `YYYY-MM-DD`; the home page takes it too). `assets/calc.js` reads them, removes them from the address before the analytics scripts start, and saves them only when the visitor asks. `llms.txt` describes the format to AI assistants — change the two together.
 *   `src/site.json` — the languages, the pages and the address of the site.
 *   `bash tool/build.sh` — runs the generator (`tool/build_pages.cjs`) in a throwaway Docker container, with nothing installed and the network off, and writes the pages. `bash tool/build.sh --check` only says whether the pages on disk are current.
 *   A new language is one entry in `src/site.json` plus one `src/i18n/<code>.json`; the generator refuses to build while a text is missing.

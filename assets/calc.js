@@ -51,7 +51,7 @@ class SchengenCalculator {
         const cutoff = new Date(target);
         cutoff.setUTCDate(cutoff.getUTCDate() - (SchengenCalculator.ROLLING_WINDOW_LENGTH - 1));
 
-        let used = 0;
+        const stays = [];
         for (const trip of this.trips) {
             const start = parseInputDate(trip.start);
             const end = parseInputDate(trip.end);
@@ -64,10 +64,24 @@ class SchengenCalculator {
             }
 
             // Clamp stays to rolling window boundaries
-            const clampedStart = start < cutoff ? cutoff : start;
-            const clampedEnd = end > target ? target : end;
+            stays.push({
+                start: start < cutoff ? cutoff : start,
+                end: end > target ? target : end
+            });
+        }
 
-            used += this._inclusiveDayCount(clampedStart, clampedEnd);
+        // A day in the area is one day however many trips cover it: leaving
+        // and re-entering on the same date, or trips that overlap, must not
+        // count a shared day twice.
+        stays.sort((a, b) => a.start - b.start);
+        let used = 0;
+        let firstFree = cutoff; // the earliest day not counted yet
+        for (const stay of stays) {
+            const from = stay.start < firstFree ? firstFree : stay.start;
+            if (from > stay.end) continue;
+            used += this._inclusiveDayCount(from, stay.end);
+            firstFree = new Date(stay.end);
+            firstFree.setUTCDate(firstFree.getUTCDate() + 1);
         }
 
         return used;
@@ -116,7 +130,101 @@ function formatDisplayDate(dateStr) {
 // Application state
 let trips = [];
 
+// Trips given in the address: #trips=ENTRY_EXIT,ENTRY_EXIT&date=DAY, every
+// date YYYY-MM-DD. They are read after "#", which a browser never sends to a
+// server, and the address is cleaned right here, before the analytics scripts
+// below this file start and could read it. Such trips are shown but not mixed
+// into the visitor's saved ones until they press Save.
+const LINK_KEY = 'schengen_calculator_link';
+let linkState = readTripsLink() || recallLink();
+
+function isRealDate(str) {
+    return /^\d{4}-\d{2}-\d{2}$/.test(str) && formatToInputDate(parseInputDate(str)) === str;
+}
+
+// The trips named by the address, or null when it names none.
+function readTripsLink() {
+    const params = new URLSearchParams(window.location.hash.slice(1));
+    // Chat programs often take the full stop after a link into the link.
+    const clean = value => (value || '').trim().replace(/[.,;)\]]+$/, '');
+    const parts = clean(params.get('trips')).split(',').map(part => part.trim()).filter(Boolean);
+    if (!params.has('trips')) return null;
+    history.replaceState(null, '', window.location.pathname + window.location.search + '#calculator');
+    if (!parts.length) return null;
+
+    const state = { trips: [], date: null, error: null };
+    parts.forEach((part, i) => {
+        const [start, end, extra] = part.split('_');
+        if (!isRealDate(start) || !isRealDate(end) || end < start || extra !== undefined) {
+            state.error = state.error || part;
+        } else {
+            state.trips.push({ id: `link-${i}`, name: '', start, end });
+        }
+    });
+    const date = clean(params.get('date'));
+    if (date) {
+        if (isRealDate(date)) state.date = date;
+        else state.error = state.error || date;
+    }
+    // One wrong date would make the whole count wrong: show none of them.
+    if (state.error) state.trips = [];
+    rememberLink(state);
+    return state;
+}
+
+// Kept for this tab only, so that a reload or a change of language does not
+// lose trips the visitor has not saved yet.
+function recallLink() {
+    try {
+        return JSON.parse(sessionStorage.getItem(LINK_KEY));
+    } catch (e) {
+        return null;
+    }
+}
+
+function rememberLink(state) {
+    try {
+        if (state && !state.error) sessionStorage.setItem(LINK_KEY, JSON.stringify(state));
+        else sessionStorage.removeItem(LINK_KEY);
+    } catch (e) {}
+}
+
+// Leaves the trips from the link: adds them to the visitor's own (save) or
+// only goes back to those.
+function closeLinkTrips(save) {
+    const fromLink = trips;
+    linkState = null;
+    rememberLink(null);
+    loadTripsFromStorage();
+    if (save) {
+        fromLink.forEach((t, i) => {
+            if (!trips.some(own => own.start === t.start && own.end === t.end)) {
+                trips.push({ ...t, id: `${Date.now()}${i}` });
+            }
+        });
+        saveTripsToStorage();
+    }
+    renderLinkBanner();
+    recalculateDashboard();
+    renderTimelineList();
+}
+
+function renderLinkBanner() {
+    const box = document.getElementById('link-banner');
+    if (!box) return;
+    box.hidden = !linkState;
+    if (!linkState) return;
+    box.innerHTML = linkState.error
+        ? `<strong>${escapeCalcHTML(calcText('link_error_title'))}</strong><p>${escapeCalcHTML(calcText('link_error_desc').replace('{part}', linkState.error))}</p>`
+        : `<strong>${escapeCalcHTML(calcText('link_title'))}</strong><p>${escapeCalcHTML(calcText('link_desc'))}</p>
+           <div class="button-group"><button type="button" class="cbtn cbtn-sm cbtn-primary" onclick="closeLinkTrips(true)">${escapeCalcHTML(calcText('link_save'))}</button><button type="button" class="cbtn cbtn-sm cbtn-secondary" onclick="closeLinkTrips(false)">${escapeCalcHTML(calcText('link_close'))}</button></div>`;
+}
+
 function loadTripsFromStorage() {
+    if (linkState && !linkState.error) {
+        trips = linkState.trips;
+        return;
+    }
     const stored = localStorage.getItem('schengen_calculator_trips');
     if (stored) {
         try {
@@ -130,6 +238,11 @@ function loadTripsFromStorage() {
 }
 
 function saveTripsToStorage() {
+    if (linkState && !linkState.error) {
+        linkState.trips = trips;
+        rememberLink(linkState);
+        return;
+    }
     localStorage.setItem('schengen_calculator_trips', JSON.stringify(trips));
 }
 
@@ -531,13 +644,28 @@ function renderCalendar() {
 }
 
 // Initialize the calculator
-window.addEventListener('DOMContentLoaded', () => {
+function initCalculator() {
     loadTripsFromStorage();
 
     const today = toDateOnly(new Date());
-    document.getElementById('inspect-date').value = formatToInputDate(today);
-    calendarViewDate = new Date(today);
+    const shown = linkState && linkState.date ? parseInputDate(linkState.date) : today;
+    document.getElementById('inspect-date').value = formatToInputDate(shown);
+    calendarViewDate = new Date(shown);
 
+    renderLinkBanner();
     recalculateDashboard();
     renderTimelineList();
+}
+
+window.addEventListener('DOMContentLoaded', initCalculator);
+
+// A link with trips opened in a tab that already shows this page changes only
+// the part after "#", and the browser does not load the page again.
+window.addEventListener('hashchange', () => {
+    const state = readTripsLink();
+    if (!state) return;
+    linkState = state;
+    cancelEditing();
+    initCalculator();
+    document.getElementById('calculator').scrollIntoView();
 });

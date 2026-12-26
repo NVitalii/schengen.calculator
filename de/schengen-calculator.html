@@ -147,7 +147,7 @@
     <!-- The calculator itself (shared widget: assets/calc.css + assets/calc.js;
          trips live in the visitor's browser localStorage, key schengen_calculator_trips,
          shared with the homepage's embedded copy - same origin, same data) -->
-    <section class="section" id="calculator" style="padding: 40px 0 80px;">
+    <section class="section" id="calculator" style="padding: 40px 0 80px; scroll-margin-top: 40px;">
         <div class="container">
             <div class="calc-grid">
                 <!-- Left: dashboard + allowance calendar -->
@@ -237,6 +237,9 @@
                             </div>
                         </div>
 
+                        <!-- Trips that came in the address (assets/calc.js fills and shows it) -->
+                        <div class="link-banner" id="link-banner" hidden></div>
+
                         <!-- Embedded form container: hidden by default, expandable -->
                         <div class="add-stay-form-container" id="form-card" style="display: none;">
                             <h4 id="form-title" data-i18n="form_title_add">
@@ -286,6 +289,10 @@
                     </div>
                 </div>
             </div>
+
+            <p class="reveal" style="text-align: center; margin-top: 16px;">
+                <a href="/de/ees-days-left.html" style="color: var(--primary); font-weight: 600;" data-i18n="ees_link">Ihre Tage auf der EU-Website (EES) prüfen →</a>
+            </p>
         </div>
     </section>
 
@@ -401,7 +408,7 @@
     </footer>
 
     <!-- Scripts -->
-    <script>window.CALC_L10N = {"locale":"de-DE","months":["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"],"weekdays":["Mo","Di","Mi","Do","Fr","Sa","So"],"strings":{"form_add_title":"Neuen Aufenthalt hinzufügen","form_edit_title":"Aufenthalt bearbeiten","btn_add":"Aufenthalt hinzufügen","btn_save":"Änderungen speichern","btn_close":"Schließen","window_prefix":"Gleitendes Zeitfenster","status_over":"Limit überschritten!","status_over_desc":"Aufenthalt überzogen! Sie haben die erlaubten 90 Tage in diesem gleitenden Zeitfenster überschritten!","status_warn":"Achtung","status_warn_desc":"Sie nähern sich Ihrem 90-Tage-Limit im Schengen-Raum!","status_safe":"Sicher","status_safe_desc":"Sie haben noch reichlich Tage für Ihre Reisen.","trips_one":"Reise","trips_other":"Reisen","empty_title":"Noch keine Reisen eingetragen","empty_desc":"Fügen Sie Ihren ersten Aufenthalt hinzu, um mit der Zählung zu beginnen.","trip_default_name":"Reise","duration_one":"{n} Tag","duration_other":"{n} Tage","edit_title":"Aufenthalt bearbeiten","delete_title":"Aufenthalt löschen","err_both_dates":"Beide Daten sind erforderlich!","err_end_before_start":"Das Ausreisedatum darf nicht vor dem Einreisedatum liegen!","confirm_delete":"Möchten Sie diesen Aufenthalt wirklich löschen?","remaining_title":"Verbleibende Tage: {n}"}};</script>
+    <script>window.CALC_L10N = {"locale":"de-DE","months":["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"],"weekdays":["Mo","Di","Mi","Do","Fr","Sa","So"],"strings":{"form_add_title":"Neuen Aufenthalt hinzufügen","form_edit_title":"Aufenthalt bearbeiten","btn_add":"Aufenthalt hinzufügen","btn_save":"Änderungen speichern","btn_close":"Schließen","window_prefix":"Gleitendes Zeitfenster","status_over":"Limit überschritten!","status_over_desc":"Aufenthalt überzogen! Sie haben die erlaubten 90 Tage in diesem gleitenden Zeitfenster überschritten!","status_warn":"Achtung","status_warn_desc":"Sie nähern sich Ihrem 90-Tage-Limit im Schengen-Raum!","status_safe":"Sicher","status_safe_desc":"Sie haben noch reichlich Tage für Ihre Reisen.","trips_one":"Reise","trips_other":"Reisen","empty_title":"Noch keine Reisen eingetragen","empty_desc":"Fügen Sie Ihren ersten Aufenthalt hinzu, um mit der Zählung zu beginnen.","trip_default_name":"Reise","duration_one":"{n} Tag","duration_other":"{n} Tage","edit_title":"Aufenthalt bearbeiten","delete_title":"Aufenthalt löschen","err_both_dates":"Beide Daten sind erforderlich!","err_end_before_start":"Das Ausreisedatum darf nicht vor dem Einreisedatum liegen!","confirm_delete":"Möchten Sie diesen Aufenthalt wirklich löschen?","remaining_title":"Verbleibende Tage: {n}","link_title":"Reisen aus dem Link","link_desc":"Sie sind noch nicht gespeichert. Ihre eigenen Reisen in diesem Browser wurden nicht verändert.","link_save":"Zu meinen speichern","link_close":"Meine anzeigen","link_error_title":"Der Link konnte nicht gelesen werden","link_error_desc":"Prüfen Sie diesen Teil: „{part}“. Daten müssen das Format JJJJ-MM-TT haben, die Ausreise darf nicht vor der Einreise liegen."}};</script>
     <script src="/assets/calc.js"></script>
     <script>
 

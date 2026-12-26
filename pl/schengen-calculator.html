@@ -147,7 +147,7 @@
     <!-- The calculator itself (shared widget: assets/calc.css + assets/calc.js;
          trips live in the visitor's browser localStorage, key schengen_calculator_trips,
          shared with the homepage's embedded copy - same origin, same data) -->
-    <section class="section" id="calculator" style="padding: 40px 0 80px;">
+    <section class="section" id="calculator" style="padding: 40px 0 80px; scroll-margin-top: 40px;">
         <div class="container">
             <div class="calc-grid">
                 <!-- Left: dashboard + allowance calendar -->
@@ -237,6 +237,9 @@
                             </div>
                         </div>
 
+                        <!-- Trips that came in the address (assets/calc.js fills and shows it) -->
+                        <div class="link-banner" id="link-banner" hidden></div>
+
                         <!-- Embedded form container: hidden by default, expandable -->
                         <div class="add-stay-form-container" id="form-card" style="display: none;">
                             <h4 id="form-title" data-i18n="form_title_add">
@@ -286,6 +289,10 @@
                     </div>
                 </div>
             </div>
+
+            <p class="reveal" style="text-align: center; margin-top: 16px;">
+                <a href="/pl/ees-days-left.html" style="color: var(--primary); font-weight: 600;" data-i18n="ees_link">Sprawdź swoje dni na stronie UE (EES) →</a>
+            </p>
         </div>
     </section>
 
@@ -401,7 +408,7 @@
     </footer>
 
     <!-- Scripts -->
-    <script>window.CALC_L10N = {"locale":"pl-PL","months":["Styczeń","Luty","Marzec","Kwiecień","Maj","Czerwiec","Lipiec","Sierpień","Wrzesień","Październik","Listopad","Grudzień"],"weekdays":["Pn","Wt","Śr","Cz","Pt","So","Nd"],"strings":{"form_add_title":"Dodaj nowy pobyt","form_edit_title":"Edytuj pobyt","btn_add":"Dodaj pobyt","btn_save":"Zapisz zmiany","btn_close":"Zamknij","window_prefix":"Ruchome okno","status_over":"Limit przekroczony!","status_over_desc":"Przekroczenie pobytu! Dozwolone 90 dni w tym ruchomym oknie zostało przekroczone!","status_warn":"Uwaga","status_warn_desc":"Zbliżasz się do limitu 90 dni w strefie Schengen!","status_safe":"Bezpiecznie","status_safe_desc":"Masz jeszcze dużo dni na podróże.","trips_one":"podróż","trips_few":"podróże","trips_other":"podróży","empty_title":"Nie dodano jeszcze podróży","empty_desc":"Dodaj pierwszy pobyt, aby zacząć liczyć.","trip_default_name":"Podróż","duration_one":"{n} dzień","duration_other":"{n} dni","edit_title":"Edytuj pobyt","delete_title":"Usuń pobyt","err_both_dates":"Obie daty są wymagane!","err_end_before_start":"Data wyjazdu nie może być wcześniejsza niż data wjazdu!","confirm_delete":"Czy na pewno chcesz usunąć ten pobyt?","remaining_title":"Pozostało dni: {n}"}};</script>
+    <script>window.CALC_L10N = {"locale":"pl-PL","months":["Styczeń","Luty","Marzec","Kwiecień","Maj","Czerwiec","Lipiec","Sierpień","Wrzesień","Październik","Listopad","Grudzień"],"weekdays":["Pn","Wt","Śr","Cz","Pt","So","Nd"],"strings":{"form_add_title":"Dodaj nowy pobyt","form_edit_title":"Edytuj pobyt","btn_add":"Dodaj pobyt","btn_save":"Zapisz zmiany","btn_close":"Zamknij","window_prefix":"Ruchome okno","status_over":"Limit przekroczony!","status_over_desc":"Przekroczenie pobytu! Dozwolone 90 dni w tym ruchomym oknie zostało przekroczone!","status_warn":"Uwaga","status_warn_desc":"Zbliżasz się do limitu 90 dni w strefie Schengen!","status_safe":"Bezpiecznie","status_safe_desc":"Masz jeszcze dużo dni na podróże.","trips_one":"podróż","trips_few":"podróże","trips_other":"podróży","empty_title":"Nie dodano jeszcze podróży","empty_desc":"Dodaj pierwszy pobyt, aby zacząć liczyć.","trip_default_name":"Podróż","duration_one":"{n} dzień","duration_other":"{n} dni","edit_title":"Edytuj pobyt","delete_title":"Usuń pobyt","err_both_dates":"Obie daty są wymagane!","err_end_before_start":"Data wyjazdu nie może być wcześniejsza niż data wjazdu!","confirm_delete":"Czy na pewno chcesz usunąć ten pobyt?","remaining_title":"Pozostało dni: {n}","link_title":"Podróże z linku","link_desc":"Nie są jeszcze zapisane. Twoje własne podróże w tej przeglądarce się nie zmieniły.","link_save":"Zapisz do moich","link_close":"Pokaż moje","link_error_title":"Nie udało się odczytać linku","link_error_desc":"Sprawdź ten fragment: „{part}”. Daty muszą mieć format RRRR-MM-DD, a wyjazd nie może być przed wjazdem."}};</script>
     <script src="/assets/calc.js"></script>
     <script>
 

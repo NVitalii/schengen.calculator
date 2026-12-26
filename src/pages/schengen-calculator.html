@@ -118,7 +118,7 @@
     <!-- The calculator itself (shared widget: assets/calc.css + assets/calc.js;
          trips live in the visitor's browser localStorage, key schengen_calculator_trips,
          shared with the homepage's embedded copy - same origin, same data) -->
-    <section class="section" id="calculator" style="padding: 40px 0 80px;">
+    <section class="section" id="calculator" style="padding: 40px 0 80px; scroll-margin-top: 40px;">
         <div class="container">
             <div class="calc-grid">
                 <!-- Left: dashboard + allowance calendar -->
@@ -208,6 +208,9 @@
                             </div>
                         </div>
 
+                        <!-- Trips that came in the address (assets/calc.js fills and shows it) -->
+                        <div class="link-banner" id="link-banner" hidden></div>
+
                         <!-- Embedded form container: hidden by default, expandable -->
                         <div class="add-stay-form-container" id="form-card" style="display: none;">
                             <h4 id="form-title" data-i18n="form_title_add">
@@ -259,6 +262,10 @@
                     </div>
                 </div>
             </div>
+
+            <p class="reveal" style="text-align: center; margin-top: 16px;">
+                <a href="{{ees}}" style="color: var(--primary); font-weight: 600;" data-i18n="ees_link">Check your days on the EU website (EES) →</a>
+            </p>
         </div>
     </section>
 

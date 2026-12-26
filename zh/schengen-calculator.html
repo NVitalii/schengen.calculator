@@ -147,7 +147,7 @@
     <!-- The calculator itself (shared widget: assets/calc.css + assets/calc.js;
          trips live in the visitor's browser localStorage, key schengen_calculator_trips,
          shared with the homepage's embedded copy - same origin, same data) -->
-    <section class="section" id="calculator" style="padding: 40px 0 80px;">
+    <section class="section" id="calculator" style="padding: 40px 0 80px; scroll-margin-top: 40px;">
         <div class="container">
             <div class="calc-grid">
                 <!-- Left: dashboard + allowance calendar -->
@@ -237,6 +237,9 @@
                             </div>
                         </div>
 
+                        <!-- Trips that came in the address (assets/calc.js fills and shows it) -->
+                        <div class="link-banner" id="link-banner" hidden></div>
+
                         <!-- Embedded form container: hidden by default, expandable -->
                         <div class="add-stay-form-container" id="form-card" style="display: none;">
                             <h4 id="form-title" data-i18n="form_title_add">
@@ -286,6 +289,10 @@
                     </div>
                 </div>
             </div>
+
+            <p class="reveal" style="text-align: center; margin-top: 16px;">
+                <a href="/zh/ees-days-left.html" style="color: var(--primary); font-weight: 600;" data-i18n="ees_link">在欧盟网站（EES）查询您的天数 →</a>
+            </p>
         </div>
     </section>
 
@@ -401,7 +408,7 @@
     </footer>
 
     <!-- Scripts -->
-    <script>window.CALC_L10N = {"locale":"zh-CN","months":["1月","2月","3月","4月","5月","6月","7月","8月","9月","10月","11月","12月"],"weekdays":["一","二","三","四","五","六","日"],"strings":{"form_add_title":"添加新行程","form_edit_title":"编辑行程","btn_add":"添加行程","btn_save":"保存更改","btn_close":"关闭","window_prefix":"滚动窗口","status_over":"已超出限制！","status_over_desc":"逾期停留！您已超出此滚动窗口内允许的 90 天！","status_warn":"注意","status_warn_desc":"您即将达到申根区 90 天的上限！","status_safe":"安全","status_safe_desc":"您还有充足的天数可用于旅行。","trips_one":"个行程","trips_other":"个行程","empty_title":"尚未添加行程","empty_desc":"添加您的第一段行程，开始记录。","trip_default_name":"行程","duration_one":"{n} 天","duration_other":"{n} 天","edit_title":"编辑行程","delete_title":"删除行程","err_both_dates":"两个日期都必须填写！","err_end_before_start":"出境日期不能早于入境日期！","confirm_delete":"确定要删除这段停留记录吗？","remaining_title":"剩余天数：{n}"},"monthYear":"{year}年{month}"};</script>
+    <script>window.CALC_L10N = {"locale":"zh-CN","months":["1月","2月","3月","4月","5月","6月","7月","8月","9月","10月","11月","12月"],"weekdays":["一","二","三","四","五","六","日"],"strings":{"form_add_title":"添加新行程","form_edit_title":"编辑行程","btn_add":"添加行程","btn_save":"保存更改","btn_close":"关闭","window_prefix":"滚动窗口","status_over":"已超出限制！","status_over_desc":"逾期停留！您已超出此滚动窗口内允许的 90 天！","status_warn":"注意","status_warn_desc":"您即将达到申根区 90 天的上限！","status_safe":"安全","status_safe_desc":"您还有充足的天数可用于旅行。","trips_one":"个行程","trips_other":"个行程","empty_title":"尚未添加行程","empty_desc":"添加您的第一段行程，开始记录。","trip_default_name":"行程","duration_one":"{n} 天","duration_other":"{n} 天","edit_title":"编辑行程","delete_title":"删除行程","err_both_dates":"两个日期都必须填写！","err_end_before_start":"出境日期不能早于入境日期！","confirm_delete":"确定要删除这段停留记录吗？","remaining_title":"剩余天数：{n}","link_title":"链接中的行程","link_desc":"这些行程尚未保存。您在此浏览器中保存的行程没有改变。","link_save":"保存到我的行程","link_close":"显示我的行程","link_error_title":"无法读取该链接","link_error_desc":"请检查这一部分：“{part}”。日期格式应为 YYYY-MM-DD，且出境日期不能早于入境日期。"},"monthYear":"{year}年{month}"};</script>
     <script src="/assets/calc.js"></script>
     <script>
 

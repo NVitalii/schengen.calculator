@@ -272,6 +272,9 @@
                             </div>
                         </div>
 
+                        <!-- Trips that came in the address (assets/calc.js fills and shows it) -->
+                        <div class="link-banner" id="link-banner" hidden></div>
+
                         <!-- Embedded form container: hidden by default, expandable -->
                         <div class="add-stay-form-container" id="form-card" style="display: none;">
                             <h4 id="form-title" data-i18n="form_title_add">
@@ -324,6 +327,9 @@
 
             <p class="reveal" style="text-align: center; margin-top: 40px;">
                 <a href="schengen-calculator.html" style="color: var(--primary); font-weight: 600;" data-i18n="calc_page_link">使い方のヒント付きの計算機ページを開く →</a>
+            </p>
+            <p class="reveal" style="text-align: center; margin-top: 12px;">
+                <a href="/ja/ees-days-left.html" style="color: var(--primary); font-weight: 600;" data-i18n="ees_link">EU公式サイト（EES）で残り日数を確認する →</a>
             </p>
         </div>
     </section>
@@ -718,7 +724,7 @@
     </footer>
 
     <!-- Scripts -->
-    <script>window.CALC_L10N = {"locale":"ja-JP","months":["1月","2月","3月","4月","5月","6月","7月","8月","9月","10月","11月","12月"],"weekdays":["月","火","水","木","金","土","日"],"strings":{"form_add_title":"新しい滞在を追加","form_edit_title":"滞在を編集","btn_add":"滞在を追加","btn_save":"変更を保存","btn_close":"閉じる","window_prefix":"対象の180日間","status_over":"上限超過！","status_over_desc":"オーバーステイです！この180日間で許可された90日を超えています！","status_warn":"注意","status_warn_desc":"シェンゲン圏の90日の上限に近づいています！","status_safe":"安全","status_safe_desc":"旅行に使える日数は十分に残っています。","trips_one":"件","trips_other":"件","empty_title":"旅行はまだありません","empty_desc":"最初の滞在を追加して、記録を始めましょう。","trip_default_name":"旅行","duration_one":"{n}日間","duration_other":"{n}日間","edit_title":"滞在を編集","delete_title":"滞在を削除","err_both_dates":"両方の日付を入力してください。","err_end_before_start":"出国日を入国日より前にすることはできません。","confirm_delete":"この滞在期間を削除してもよろしいですか？","remaining_title":"残り日数：{n}"},"monthYear":"{year}年{month}"};</script>
+    <script>window.CALC_L10N = {"locale":"ja-JP","months":["1月","2月","3月","4月","5月","6月","7月","8月","9月","10月","11月","12月"],"weekdays":["月","火","水","木","金","土","日"],"strings":{"form_add_title":"新しい滞在を追加","form_edit_title":"滞在を編集","btn_add":"滞在を追加","btn_save":"変更を保存","btn_close":"閉じる","window_prefix":"対象の180日間","status_over":"上限超過！","status_over_desc":"オーバーステイです！この180日間で許可された90日を超えています！","status_warn":"注意","status_warn_desc":"シェンゲン圏の90日の上限に近づいています！","status_safe":"安全","status_safe_desc":"旅行に使える日数は十分に残っています。","trips_one":"件","trips_other":"件","empty_title":"旅行はまだありません","empty_desc":"最初の滞在を追加して、記録を始めましょう。","trip_default_name":"旅行","duration_one":"{n}日間","duration_other":"{n}日間","edit_title":"滞在を編集","delete_title":"滞在を削除","err_both_dates":"両方の日付を入力してください。","err_end_before_start":"出国日を入国日より前にすることはできません。","confirm_delete":"この滞在期間を削除してもよろしいですか？","remaining_title":"残り日数：{n}","link_title":"リンクに含まれる旅行","link_desc":"まだ保存されていません。このブラウザに保存済みの旅行は変更されていません。","link_save":"自分の旅行に保存","link_close":"自分の旅行を表示","link_error_title":"リンクを読み取れませんでした","link_error_desc":"この部分を確認してください：「{part}」。日付は YYYY-MM-DD 形式で、出国日は入国日以降にしてください。"},"monthYear":"{year}年{month}"};</script>
     <script src="/assets/calc.js"></script>
     <script>
 

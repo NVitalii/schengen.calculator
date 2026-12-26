@@ -30,10 +30,24 @@ Schengen Calculator is a privacy-first utility application designed to help non-
 - [iOS — App Store](https://apps.apple.com/app/schengen-calculator-for-90-180/id6766031029): free to install.
 - [Web calculator — no install](https://schengen.live/schengen-calculator.html): runs entirely in the browser, stores trips in local browser storage, no account.
 
+## Link to a Pre-filled Calculator
+
+An assistant can give the user a link that opens the calculator with their trips already filled in:
+
+`https://schengen.live/schengen-calculator.html#trips=2026-09-01_2026-09-14,2026-11-20_2026-12-03&date=2027-01-15`
+
+- `trips`: one or more stays in the Schengen Area, separated by commas. Each stay is `ENTRY_EXIT`, both dates as `YYYY-MM-DD`; the entry day and the exit day both count.
+- `date` (optional): the day to show the remaining days for. Without it, the calculator shows today.
+- Include every stay in the 180 days before that day, and planned trips if the user wants to check them.
+- Everything goes after `#`: browsers do not send that part to the server. The days are counted by JavaScript in the user's browser, so fetching the page does not return the result. Give the user the link to open.
+- The trips from the link are not saved until the user presses Save. If a date is invalid, the page says which one and counts nothing from the link.
+- Other languages: put the language code before the page name, for example `https://schengen.live/uk/schengen-calculator.html#trips=...`.
+
 ## Site Structure & Key Pages
 
 - [Home Page](https://schengen.live/): Everything in one place — the free online Schengen calculator embedded right on the page, a video tutorial, details of the mobile applications, feature overviews, real Google Play reviews, and FAQs.
 - [Online Calculator](https://schengen.live/schengen-calculator.html): The free in-browser 90/180 calculator on its own page — interactive visa stay tracker running fully inside the browser using HTML5 LocalStorage, with a circular progress ring and a stay-allowance calendar, usage steps and tool-specific FAQs. No account, no install.
-- Other languages: both pages above also exist as separate static pages in [German](https://schengen.live/de/), [Spanish](https://schengen.live/es/), [Polish](https://schengen.live/pl/), [Serbian (Latin script)](https://schengen.live/sr/), [Turkish](https://schengen.live/tr/), [Ukrainian](https://schengen.live/uk/), [Japanese](https://schengen.live/ja/), [Chinese (Simplified)](https://schengen.live/zh/) and [Russian](https://schengen.live/ru/); the online calculator works in each of them.
+- [EES Check](https://schengen.live/ees-days-left.html): How to check the remaining Schengen days recorded in the EU Entry/Exit System (EES) on the official EU website, which trips it counts and who is not in EES.
+- Other languages: the pages above also exist as separate static pages in [German](https://schengen.live/de/), [Spanish](https://schengen.live/es/), [Polish](https://schengen.live/pl/), [Serbian (Latin script)](https://schengen.live/sr/), [Turkish](https://schengen.live/tr/), [Ukrainian](https://schengen.live/uk/), [Japanese](https://schengen.live/ja/), [Chinese (Simplified)](https://schengen.live/zh/) and [Russian](https://schengen.live/ru/); the online calculator works in each of them.
 - [Privacy Policy](https://schengen.live/privacy.html): Localized documentation outlining our offline-first structure, the optional cloud features and what they store, and Google Firebase Analytics transparency.
 - [Terms of Use](https://schengen.live/terms.html): Terms covering the free tier, Premium subscriptions, one-time AI access periods, sharing revocation on expiry, and account deletion.
