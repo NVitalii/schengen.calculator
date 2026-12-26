@@ -524,6 +524,33 @@
     color: #b91c1c;
 }
 
+/* Trips that came in the address (calc.js, readTripsLink) */
+#calculator .link-banner {
+    background: #eef6fb;
+    border: 1px solid rgba(27, 73, 101, 0.2);
+    border-radius: var(--radius-md);
+    padding: 16px 18px;
+    margin-bottom: 20px;
+}
+
+#calculator .link-banner[hidden] {
+    display: none;
+}
+
+#calculator .link-banner strong {
+    color: var(--dark);
+}
+
+#calculator .link-banner p {
+    font-size: 0.95rem;
+    margin: 4px 0 0;
+    overflow-wrap: anywhere;
+}
+
+#calculator .link-banner .button-group {
+    margin-top: 12px;
+}
+
 /* Trip checklist */
 #calculator .trip-list-header {
     display: flex;

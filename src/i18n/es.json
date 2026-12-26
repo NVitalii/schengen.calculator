@@ -10,6 +10,10 @@
       "description": "Calcula tus días Schengen 90/180 online, sin registro ni instalación. Añade las fechas de entrada y salida y consulta los días usados y los que te quedan en cualquier fecha, pasada o futura. Tus viajes se quedan en tu navegador.",
       "og_description": "Calcula tus días Schengen 90/180 online, sin registro ni instalación. Añade tus estancias y consulta los días que te quedan en cualquier fecha. Tus viajes se quedan en tu navegador.",
       "app_name": "Calculadora Schengen online gratuita"
+    },
+    "ees": {
+      "title": "¿Cuántos días Schengen te quedan según el EES? Cómo consultarlo",
+      "description": "Cómo consultar los días que te quedan en Schengen en el Sistema de Entradas y Salidas (EES) desde la web oficial de la UE: qué datos necesitas, qué viajes cuentan y cómo planificar el siguiente."
     }
   },
   "common": {
@@ -18,6 +22,7 @@
     "btn_apple_soon": "Consíguelo en el",
     "footer_contact": "Contactar con soporte",
     "footer_privacy": "Política de privacidad",
+    "ees_link": "Consulta tus días en la web de la UE (EES) →",
     "footer_terms": "Términos de uso",
     "dash_header": "Tus días disponibles",
     "days_left_lbl": "Restantes",
@@ -157,6 +162,30 @@
     "cta_subtitle": "La app móvil gratuita controla automáticamente los mismos días 90/180, con recordatorios, perfiles familiares y modo sin conexión completo.",
     "cta_home_link": "Más sobre la app: funciones, opiniones y un videotutorial"
   },
+  "ees": {
+    "nav_calc": "Calculadora",
+    "nav_app": "App móvil",
+    "nav_ees": "Consulta EES",
+    "page_title": "Cuántos días Schengen te quedan según el EES",
+    "page_sub": "El EES es el sistema de la UE que registra las entradas y salidas en lugar de los sellos del pasaporte. Puedes consultar los días que te quedan en la web oficial de la UE.",
+    "check_title": "Cómo consultarlo",
+    "check_1": "Ten a mano el pasaporte con el que cruzaste la frontera.",
+    "check_2": "Abre la página oficial de la UE e indica el tipo y el número del documento, el país que lo expidió y el país al que viajas.",
+    "check_3": "Si quieres, añade las fechas de entrada y salida. Sin ellas, la web usa el día de hoy.",
+    "btn_official": "Abrir la web de la UE",
+    "check_note": "Los datos del pasaporte solo los introduces en la web de la UE. Nosotros no los vemos.",
+    "counts_title": "Qué tiene en cuenta la web de la UE",
+    "counts_desc": "Solo los viajes que empezaron el 10 de abril de 2026 o después.",
+    "not_title": "Quién no figura en el EES",
+    "not_1": "Los ciudadanos de los países de la UE, Islandia, Liechtenstein, Noruega y Suiza.",
+    "not_2": "Las personas con un permiso de residencia o un visado de larga duración de un país que utiliza el EES.",
+    "plan_title": "¿Planeas el próximo viaje?",
+    "plan_desc": "La calculadora muestra los días que te quedan en cualquier fecha futura. Añade los viajes pasados y los previstos, y contará los días según la regla 90/180.",
+    "btn_calc": "Calcular mis días",
+    "cta_title": "Tus viajes, siempre a mano",
+    "cta_subtitle": "La app móvil gratuita controla automáticamente los mismos días 90/180, con recordatorios, perfiles familiares y modo sin conexión completo.",
+    "cta_home_link": "Más sobre la app: funciones, opiniones y un videotutorial"
+  },
   "calc": {
     "months": ["Enero", "Febrero", "Marzo", "Abril", "Mayo", "Junio", "Julio", "Agosto", "Septiembre", "Octubre", "Noviembre", "Diciembre"],
     "monthYear": "{month} de {year}",
@@ -186,7 +215,13 @@
       "err_both_dates": "¡Las dos fechas son obligatorias!",
       "err_end_before_start": "¡La fecha de salida no puede ser anterior a la de entrada!",
       "confirm_delete": "¿Seguro que quieres eliminar este periodo de estancia?",
-      "remaining_title": "Días restantes: {n}"
+      "remaining_title": "Días restantes: {n}",
+      "link_title": "Viajes del enlace",
+      "link_desc": "Aún no están guardados. Tus propios viajes en este navegador no han cambiado.",
+      "link_save": "Guardar con los míos",
+      "link_close": "Ver los míos",
+      "link_error_title": "No se pudo leer el enlace",
+      "link_error_desc": "Revisa esta parte: «{part}». Las fechas deben tener el formato AAAA-MM-DD y la salida no puede ser anterior a la entrada."
     }
   }
 }

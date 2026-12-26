@@ -272,6 +272,9 @@
                             </div>
                         </div>
 
+                        <!-- Trips that came in the address (assets/calc.js fills and shows it) -->
+                        <div class="link-banner" id="link-banner" hidden></div>
+
                         <!-- Embedded form container: hidden by default, expandable -->
                         <div class="add-stay-form-container" id="form-card" style="display: none;">
                             <h4 id="form-title" data-i18n="form_title_add">
@@ -324,6 +327,9 @@
 
             <p class="reveal" style="text-align: center; margin-top: 40px;">
                 <a href="schengen-calculator.html" style="color: var(--primary); font-weight: 600;" data-i18n="calc_page_link">Otvorite kalkulator na posebnoj stranici, sa uputstvom →</a>
+            </p>
+            <p class="reveal" style="text-align: center; margin-top: 12px;">
+                <a href="/sr/ees-days-left.html" style="color: var(--primary); font-weight: 600;" data-i18n="ees_link">Proverite svoje dane na sajtu EU (EES) →</a>
             </p>
         </div>
     </section>
@@ -718,7 +724,7 @@
     </footer>
 
     <!-- Scripts -->
-    <script>window.CALC_L10N = {"locale":"sr-Latn-RS","months":["Januar","Februar","Mart","April","Maj","Jun","Jul","Avgust","Septembar","Oktobar","Novembar","Decembar"],"weekdays":["Po","Ut","Sr","Če","Pe","Su","Ne"],"strings":{"form_add_title":"Dodaj novi boravak","form_edit_title":"Izmeni boravak","btn_add":"Dodaj boravak","btn_save":"Sačuvaj izmene","btn_close":"Zatvori","window_prefix":"Pokretni period","status_over":"Limit je prekoračen!","status_over_desc":"Prekoračenje boravka! Premašili ste dozvoljenih 90 dana u ovom pokretnom periodu!","status_warn":"Upozorenje","status_warn_desc":"Približavate se limitu od 90 dana u šengenskom prostoru!","status_safe":"Bezbedno","status_safe_desc":"Imate dovoljno dana za svoja putovanja.","trips_one":"putovanje","trips_other":"putovanja","empty_title":"Još nema putovanja","empty_desc":"Dodajte svoj prvi boravak da počnete praćenje.","trip_default_name":"Putovanje","duration_one":"{n} dan","duration_other":"{n} dana","edit_title":"Izmeni boravak","delete_title":"Obriši boravak","err_both_dates":"Oba datuma su obavezna!","err_end_before_start":"Datum izlaska ne može biti pre datuma ulaska!","confirm_delete":"Da li ste sigurni da želite da obrišete ovaj boravak?","remaining_title":"Preostalo dana: {n}"}};</script>
+    <script>window.CALC_L10N = {"locale":"sr-Latn-RS","months":["Januar","Februar","Mart","April","Maj","Jun","Jul","Avgust","Septembar","Oktobar","Novembar","Decembar"],"weekdays":["Po","Ut","Sr","Če","Pe","Su","Ne"],"strings":{"form_add_title":"Dodaj novi boravak","form_edit_title":"Izmeni boravak","btn_add":"Dodaj boravak","btn_save":"Sačuvaj izmene","btn_close":"Zatvori","window_prefix":"Pokretni period","status_over":"Limit je prekoračen!","status_over_desc":"Prekoračenje boravka! Premašili ste dozvoljenih 90 dana u ovom pokretnom periodu!","status_warn":"Upozorenje","status_warn_desc":"Približavate se limitu od 90 dana u šengenskom prostoru!","status_safe":"Bezbedno","status_safe_desc":"Imate dovoljno dana za svoja putovanja.","trips_one":"putovanje","trips_other":"putovanja","empty_title":"Još nema putovanja","empty_desc":"Dodajte svoj prvi boravak da počnete praćenje.","trip_default_name":"Putovanje","duration_one":"{n} dan","duration_other":"{n} dana","edit_title":"Izmeni boravak","delete_title":"Obriši boravak","err_both_dates":"Oba datuma su obavezna!","err_end_before_start":"Datum izlaska ne može biti pre datuma ulaska!","confirm_delete":"Da li ste sigurni da želite da obrišete ovaj boravak?","remaining_title":"Preostalo dana: {n}","link_title":"Putovanja iz linka","link_desc":"Još nisu sačuvana. Vaša putovanja u ovom pregledaču nisu promenjena.","link_save":"Sačuvaj u moja","link_close":"Prikaži moja","link_error_title":"Link nije mogao da se pročita","link_error_desc":"Proverite ovaj deo: „{part}“. Datumi moraju biti u formatu GGGG-MM-DD, a izlazak ne sme biti pre ulaska."}};</script>
     <script src="/assets/calc.js"></script>
     <script>
 

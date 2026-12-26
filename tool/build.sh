@@ -3,7 +3,7 @@
 # container and puts the result into this folder.
 #
 #   bash tool/build.sh           build: writes index.html, schengen-calculator.html,
-#                                <language>/..., sitemap.xml
+#                                ees-days-left.html, <language>/..., sitemap.xml
 #   bash tool/build.sh --check   only says whether the pages on disk are current
 #
 # Why a container: the owner's rule (2026-11-10) - builds and checks never run
@@ -45,10 +45,10 @@ tree="$(GIT_INDEX_FILE="$idx" git write-tree)" || exit 1
 if [ "$mode" = "--check" ]; then
   # The sources plus everything the generator writes: the pages at the root,
   # the two-letter language folders, the sitemap. Not the videos in assets/.
-  paths="$(git ls-tree --name-only "$tree" | grep -E '^(src|tool|sitemap\.xml|index\.html|schengen-calculator\.html|[a-z]{2})$' | tr '\n' ' ')"
+  paths="$(git ls-tree --name-only "$tree" | grep -E '^(src|tool|sitemap\.xml|index\.html|schengen-calculator\.html|ees-days-left\.html|[a-z]{2})$' | tr '\n' ' ')"
   # shellcheck disable=SC2086
   git -c core.autocrlf=false archive --format=tar "$tree" $paths \
-    | MSYS_NO_PATHCONV=1 docker run --rm -i --network none "$IMAGE" \
+    | MSYS_NO_PATHCONV=1 docker run --rm -i --network none --pull never --cpus=1 --memory=1g --name "schengen-calculator-build-$$" "$IMAGE" \
         sh -c 'mkdir -p /w && tar -xf - -C /w && cd /w && node tool/build_pages.cjs --check'
   st=("${PIPESTATUS[@]}")
   [ "${st[0]}" -ne 0 ] && { echo "build: packing the files failed (rc=${st[0]})" >&2; exit 1; }
@@ -58,7 +58,7 @@ fi
 # The container prints only the archive of the result on stdout; the
 # generator's own messages go to stderr.
 git -c core.autocrlf=false archive --format=tar "$tree" src tool \
-  | MSYS_NO_PATHCONV=1 docker run --rm -i --network none "$IMAGE" \
+  | MSYS_NO_PATHCONV=1 docker run --rm -i --network none --pull never --cpus=1 --memory=1g --name "schengen-calculator-build-$$" "$IMAGE" \
       sh -c 'mkdir -p /w /out && tar -xf - -C /w && cd /w && node tool/build_pages.cjs --out /out && tar -cf - -C /out .' \
   > "$tarball"
 st=("${PIPESTATUS[@]}")

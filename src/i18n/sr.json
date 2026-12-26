@@ -10,6 +10,10 @@
       "description": "Izračunajte dane u Šengenu po pravilu 90/180 onlajn — bez registracije i instalacije. Unesite datume ulaska i izlaska i vidite iskorišćene i preostale dane za bilo koji datum. Putovanja ostaju u vašem pregledaču.",
       "og_description": "Izračunajte dane u Šengenu po pravilu 90/180 onlajn — bez registracije i instalacije. Dodajte boravke i vidite preostale dane za bilo koji datum. Putovanja ostaju u vašem pregledaču.",
       "app_name": "Besplatan onlajn Šengen kalkulator"
+    },
+    "ees": {
+      "title": "Koliko vam je dana u Šengenu ostalo prema EES-u? Kako da proverite",
+      "description": "Kako da proverite preostale dane u Šengenu u Sistemu ulaska/izlaska (EES) na zvaničnom sajtu EU: koji podaci su potrebni, koja putovanja se računaju i kako da isplanirate sledeće."
     }
   },
   "common": {
@@ -18,6 +22,7 @@
     "btn_apple_soon": "Preuzmite sa",
     "footer_contact": "Podrška",
     "footer_privacy": "Politika privatnosti",
+    "ees_link": "Proverite svoje dane na sajtu EU (EES) →",
     "footer_terms": "Uslovi korišćenja",
     "dash_header": "Vaš dozvoljeni boravak",
     "days_left_lbl": "Preostalo",
@@ -157,6 +162,30 @@
     "cta_subtitle": "Besplatna mobilna aplikacija automatski prati istih 90/180 dana — sa podsetnicima, porodičnim profilima i potpunim radom bez interneta.",
     "cta_home_link": "Više o aplikaciji — mogućnosti, utisci korisnika i video uputstvo"
   },
+  "ees": {
+    "nav_calc": "Kalkulator",
+    "nav_app": "Mobilna aplikacija",
+    "nav_ees": "EES provera",
+    "page_title": "Koliko vam je dana u Šengenu ostalo prema EES-u",
+    "page_sub": "EES je sistem EU koji beleži ulaske i izlaske umesto pečata u pasošu. Preostale dane možete da proverite na zvaničnom sajtu EU.",
+    "check_title": "Kako da proverite",
+    "check_1": "Pripremite pasoš sa kojim ste prelazili granicu.",
+    "check_2": "Otvorite zvaničnu stranicu EU i unesite vrstu i broj dokumenta, zemlju koja ga je izdala i zemlju u koju putujete.",
+    "check_3": "Ako želite, dodajte datume ulaska i izlaska. Bez njih sajt uzima današnji dan.",
+    "btn_official": "Otvori sajt EU",
+    "check_note": "Podatke iz pasoša unosite samo na sajtu EU. Mi ih ne vidimo.",
+    "counts_title": "Šta sajt EU računa",
+    "counts_desc": "Samo putovanja koja su počela 10. aprila 2026. ili kasnije.",
+    "not_title": "Koga nema u EES-u",
+    "not_1": "Državljana zemalja EU, Islanda, Lihtenštajna, Norveške i Švajcarske.",
+    "not_2": "Osoba sa boravišnom dozvolom ili vizom za duži boravak zemlje koja koristi EES.",
+    "plan_title": "Planirate sledeće putovanje?",
+    "plan_desc": "Kalkulator pokazuje preostale dane za bilo koji budući datum. Dodajte prošla i planirana putovanja i on će izbrojati dane po pravilu 90/180.",
+    "btn_calc": "Izračunaj moje dane",
+    "cta_title": "Vaša putovanja uvek pri ruci",
+    "cta_subtitle": "Besplatna mobilna aplikacija automatski prati istih 90/180 dana — sa podsetnicima, porodičnim profilima i potpunim radom bez interneta.",
+    "cta_home_link": "Više o aplikaciji — mogućnosti, utisci korisnika i video uputstvo"
+  },
   "calc": {
     "months": ["Januar", "Februar", "Mart", "April", "Maj", "Jun", "Jul", "Avgust", "Septembar", "Oktobar", "Novembar", "Decembar"],
     "weekdays": ["Po", "Ut", "Sr", "Če", "Pe", "Su", "Ne"],
@@ -185,7 +214,13 @@
       "err_both_dates": "Oba datuma su obavezna!",
       "err_end_before_start": "Datum izlaska ne može biti pre datuma ulaska!",
       "confirm_delete": "Da li ste sigurni da želite da obrišete ovaj boravak?",
-      "remaining_title": "Preostalo dana: {n}"
+      "remaining_title": "Preostalo dana: {n}",
+      "link_title": "Putovanja iz linka",
+      "link_desc": "Još nisu sačuvana. Vaša putovanja u ovom pregledaču nisu promenjena.",
+      "link_save": "Sačuvaj u moja",
+      "link_close": "Prikaži moja",
+      "link_error_title": "Link nije mogao da se pročita",
+      "link_error_desc": "Proverite ovaj deo: „{part}“. Datumi moraju biti u formatu GGGG-MM-DD, a izlazak ne sme biti pre ulaska."
     }
   }
 }

@@ -10,6 +10,10 @@
       "description": "Oblicz dni w Schengen według zasady 90/180 online – bez rejestracji i instalacji. Dodaj daty wjazdu i wyjazdu i zobacz wykorzystane oraz pozostałe dni na dowolny dzień, przeszły lub przyszły. Podróże zostają w Twojej przeglądarce.",
       "og_description": "Oblicz dni w Schengen według zasady 90/180 online – bez rejestracji i instalacji. Dodaj pobyty i zobacz pozostałe dni na dowolny dzień. Podróże zostają w Twojej przeglądarce.",
       "app_name": "Darmowy kalkulator Schengen online"
+    },
+    "ees": {
+      "title": "Ile dni w Schengen zostało Ci według EES? Jak to sprawdzić",
+      "description": "Jak sprawdzić pozostałe dni w strefie Schengen w systemie wjazdu/wyjazdu (EES) na oficjalnej stronie UE: jakie dane przygotować, które podróże się liczą i jak zaplanować następną."
     }
   },
   "common": {
@@ -18,6 +22,7 @@
     "btn_apple_soon": "Pobierz w",
     "footer_contact": "Kontakt z pomocą techniczną",
     "footer_privacy": "Polityka prywatności",
+    "ees_link": "Sprawdź swoje dni na stronie UE (EES) →",
     "footer_terms": "Regulamin",
     "dash_header": "Twój limit pobytu",
     "days_left_lbl": "Zostało",
@@ -157,6 +162,30 @@
     "cta_subtitle": "Darmowa aplikacja mobilna automatycznie śledzi te same dni 90/180 – z przypomnieniami, profilami rodzinnymi i pełnym trybem offline.",
     "cta_home_link": "Więcej o aplikacji – funkcje, opinie i poradnik wideo"
   },
+  "ees": {
+    "nav_calc": "Kalkulator",
+    "nav_app": "Aplikacja mobilna",
+    "nav_ees": "Sprawdź w EES",
+    "page_title": "Ile dni w Schengen zostało Ci według EES",
+    "page_sub": "EES to unijny system, który rejestruje wjazdy i wyjazdy zamiast stempli w paszporcie. Pozostałe dni możesz sprawdzić na oficjalnej stronie UE.",
+    "check_title": "Jak sprawdzić",
+    "check_1": "Przygotuj paszport, z którym przekraczasz granicę.",
+    "check_2": "Otwórz oficjalną stronę UE i podaj rodzaj i numer dokumentu, kraj wydania oraz kraj, do którego jedziesz.",
+    "check_3": "Jeśli chcesz, dodaj daty wjazdu i wyjazdu. Bez nich strona przyjmuje dzisiejszy dzień.",
+    "btn_official": "Otwórz stronę UE",
+    "check_note": "Dane paszportu podajesz tylko na stronie UE. My ich nie widzimy.",
+    "counts_title": "Co uwzględnia strona UE",
+    "counts_desc": "Tylko podróże rozpoczęte 10 kwietnia 2026 r. lub później.",
+    "not_title": "Kogo nie ma w EES",
+    "not_1": "Obywateli krajów UE, Islandii, Liechtensteinu, Norwegii i Szwajcarii.",
+    "not_2": "Osób z dokumentem pobytowym lub wizą długoterminową kraju, który korzysta z EES.",
+    "plan_title": "Planujesz następną podróż?",
+    "plan_desc": "Kalkulator pokazuje pozostałe dni na dowolny przyszły dzień. Dodaj minione i planowane podróże, a policzy dni według zasady 90/180.",
+    "btn_calc": "Policz moje dni",
+    "cta_title": "Twoje podróże zawsze pod ręką",
+    "cta_subtitle": "Darmowa aplikacja mobilna automatycznie śledzi te same dni 90/180 – z przypomnieniami, profilami rodzinnymi i pełnym trybem offline.",
+    "cta_home_link": "Więcej o aplikacji – funkcje, opinie i poradnik wideo"
+  },
   "calc": {
     "months": ["Styczeń", "Luty", "Marzec", "Kwiecień", "Maj", "Czerwiec", "Lipiec", "Sierpień", "Wrzesień", "Październik", "Listopad", "Grudzień"],
     "weekdays": ["Pn", "Wt", "Śr", "Cz", "Pt", "So", "Nd"],
@@ -186,7 +215,13 @@
       "err_both_dates": "Obie daty są wymagane!",
       "err_end_before_start": "Data wyjazdu nie może być wcześniejsza niż data wjazdu!",
       "confirm_delete": "Czy na pewno chcesz usunąć ten pobyt?",
-      "remaining_title": "Pozostało dni: {n}"
+      "remaining_title": "Pozostało dni: {n}",
+      "link_title": "Podróże z linku",
+      "link_desc": "Nie są jeszcze zapisane. Twoje własne podróże w tej przeglądarce się nie zmieniły.",
+      "link_save": "Zapisz do moich",
+      "link_close": "Pokaż moje",
+      "link_error_title": "Nie udało się odczytać linku",
+      "link_error_desc": "Sprawdź ten fragment: „{part}”. Daty muszą mieć format RRRR-MM-DD, a wyjazd nie może być przed wjazdem."
     }
   }
 }

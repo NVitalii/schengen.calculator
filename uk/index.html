@@ -272,6 +272,9 @@
                             </div>
                         </div>
 
+                        <!-- Trips that came in the address (assets/calc.js fills and shows it) -->
+                        <div class="link-banner" id="link-banner" hidden></div>
+
                         <!-- Embedded form container: hidden by default, expandable -->
                         <div class="add-stay-form-container" id="form-card" style="display: none;">
                             <h4 id="form-title" data-i18n="form_title_add">
@@ -324,6 +327,9 @@
 
             <p class="reveal" style="text-align: center; margin-top: 40px;">
                 <a href="schengen-calculator.html" style="color: var(--primary); font-weight: 600;" data-i18n="calc_page_link">Відкрити калькулятор на окремій сторінці з підказками →</a>
+            </p>
+            <p class="reveal" style="text-align: center; margin-top: 12px;">
+                <a href="/uk/ees-days-left.html" style="color: var(--primary); font-weight: 600;" data-i18n="ees_link">Перевірити свої дні на сайті ЄС (EES) →</a>
             </p>
         </div>
     </section>
@@ -718,7 +724,7 @@
     </footer>
 
     <!-- Scripts -->
-    <script>window.CALC_L10N = {"locale":"uk-UA","months":["Січень","Лютий","Березень","Квітень","Травень","Червень","Липень","Серпень","Вересень","Жовтень","Листопад","Грудень"],"weekdays":["Пн","Вт","Ср","Чт","Пт","Сб","Нд"],"strings":{"form_add_title":"Додати нову поїздку","form_edit_title":"Редагувати поїздку","btn_add":"Додати","btn_save":"Зберегти","btn_close":"Закрити","window_prefix":"Плаваюче вікно","status_over":"Перевищено ліміт!","status_over_desc":"Порушення ліміту перебування! Ви перевищили дозволені 90 днів у цьому плаваючому вікні!","status_warn":"Увага","status_warn_desc":"Ви наближаєтеся до ліміту в 90 днів у Шенгенській зоні!","status_safe":"Безпечно","status_safe_desc":"У вас достатньо днів для подорожей.","trips_one":"поїздка","trips_few":"поїздки","trips_other":"поїздок","empty_title":"Немає поїздок","empty_desc":"Додайте свою першу поїздку, щоб розпочати відстеження.","trip_default_name":"Подорож","duration_one":"{n} день","duration_few":"{n} дні","duration_other":"{n} днів","edit_title":"Редагувати","delete_title":"Видалити","err_both_dates":"Обидві дати обов'язкові!","err_end_before_start":"Дата виїзду не може бути раніше дати в'їзду!","confirm_delete":"Ви впевнені, що хочете видалити цей період перебування?","remaining_title":"Залишилось днів: {n}"}};</script>
+    <script>window.CALC_L10N = {"locale":"uk-UA","months":["Січень","Лютий","Березень","Квітень","Травень","Червень","Липень","Серпень","Вересень","Жовтень","Листопад","Грудень"],"weekdays":["Пн","Вт","Ср","Чт","Пт","Сб","Нд"],"strings":{"form_add_title":"Додати нову поїздку","form_edit_title":"Редагувати поїздку","btn_add":"Додати","btn_save":"Зберегти","btn_close":"Закрити","window_prefix":"Плаваюче вікно","status_over":"Перевищено ліміт!","status_over_desc":"Порушення ліміту перебування! Ви перевищили дозволені 90 днів у цьому плаваючому вікні!","status_warn":"Увага","status_warn_desc":"Ви наближаєтеся до ліміту в 90 днів у Шенгенській зоні!","status_safe":"Безпечно","status_safe_desc":"У вас достатньо днів для подорожей.","trips_one":"поїздка","trips_few":"поїздки","trips_other":"поїздок","empty_title":"Немає поїздок","empty_desc":"Додайте свою першу поїздку, щоб розпочати відстеження.","trip_default_name":"Подорож","duration_one":"{n} день","duration_few":"{n} дні","duration_other":"{n} днів","edit_title":"Редагувати","delete_title":"Видалити","err_both_dates":"Обидві дати обов'язкові!","err_end_before_start":"Дата виїзду не може бути раніше дати в'їзду!","confirm_delete":"Ви впевнені, що хочете видалити цей період перебування?","remaining_title":"Залишилось днів: {n}","link_title":"Поїздки з посилання","link_desc":"Вони ще не збережені. Ваші власні поїздки в цьому браузері не змінилися.","link_save":"Зберегти до моїх","link_close":"Показати мої","link_error_title":"Посилання не вдалося прочитати","link_error_desc":"Перевірте цю частину: «{part}». Дати мають бути у форматі РРРР-ММ-ДД, виїзд не раніше в'їзду."}};</script>
     <script src="/assets/calc.js"></script>
     <script>
 

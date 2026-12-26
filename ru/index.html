@@ -272,6 +272,9 @@
                             </div>
                         </div>
 
+                        <!-- Trips that came in the address (assets/calc.js fills and shows it) -->
+                        <div class="link-banner" id="link-banner" hidden></div>
+
                         <!-- Embedded form container: hidden by default, expandable -->
                         <div class="add-stay-form-container" id="form-card" style="display: none;">
                             <h4 id="form-title" data-i18n="form_title_add">
@@ -324,6 +327,9 @@
 
             <p class="reveal" style="text-align: center; margin-top: 40px;">
                 <a href="schengen-calculator.html" style="color: var(--primary); font-weight: 600;" data-i18n="calc_page_link">Открыть калькулятор на отдельной странице с подсказками →</a>
+            </p>
+            <p class="reveal" style="text-align: center; margin-top: 12px;">
+                <a href="/ru/ees-days-left.html" style="color: var(--primary); font-weight: 600;" data-i18n="ees_link">Проверить свои дни на сайте ЕС (EES) →</a>
             </p>
         </div>
     </section>
@@ -718,7 +724,7 @@
     </footer>
 
     <!-- Scripts -->
-    <script>window.CALC_L10N = {"locale":"ru-RU","months":["Январь","Февраль","Март","Апрель","Май","Июнь","Июль","Август","Сентябрь","Октябрь","Ноябрь","Декабрь"],"weekdays":["Пн","Вт","Ср","Чт","Пт","Сб","Вс"],"strings":{"form_add_title":"Добавить поездку","form_edit_title":"Изменить поездку","btn_add":"Добавить","btn_save":"Сохранить","btn_close":"Закрыть","window_prefix":"Скользящее окно","status_over":"Лимит превышен!","status_over_desc":"Срок пребывания превышен! Вы вышли за разрешённые 90 дней в этом скользящем окне!","status_warn":"Внимание","status_warn_desc":"Вы приближаетесь к лимиту в 90 дней в Шенгенской зоне!","status_safe":"Безопасно","status_safe_desc":"У вас достаточно дней для поездок.","trips_one":"поездка","trips_few":"поездки","trips_other":"поездок","empty_title":"Поездок пока нет","empty_desc":"Добавьте первую поездку, чтобы начать подсчёт.","trip_default_name":"Поездка","duration_one":"{n} день","duration_few":"{n} дня","duration_other":"{n} дней","edit_title":"Изменить","delete_title":"Удалить","err_both_dates":"Нужны обе даты!","err_end_before_start":"Дата выезда не может быть раньше даты въезда!","confirm_delete":"Удалить этот период пребывания?","remaining_title":"Осталось дней: {n}"}};</script>
+    <script>window.CALC_L10N = {"locale":"ru-RU","months":["Январь","Февраль","Март","Апрель","Май","Июнь","Июль","Август","Сентябрь","Октябрь","Ноябрь","Декабрь"],"weekdays":["Пн","Вт","Ср","Чт","Пт","Сб","Вс"],"strings":{"form_add_title":"Добавить поездку","form_edit_title":"Изменить поездку","btn_add":"Добавить","btn_save":"Сохранить","btn_close":"Закрыть","window_prefix":"Скользящее окно","status_over":"Лимит превышен!","status_over_desc":"Срок пребывания превышен! Вы вышли за разрешённые 90 дней в этом скользящем окне!","status_warn":"Внимание","status_warn_desc":"Вы приближаетесь к лимиту в 90 дней в Шенгенской зоне!","status_safe":"Безопасно","status_safe_desc":"У вас достаточно дней для поездок.","trips_one":"поездка","trips_few":"поездки","trips_other":"поездок","empty_title":"Поездок пока нет","empty_desc":"Добавьте первую поездку, чтобы начать подсчёт.","trip_default_name":"Поездка","duration_one":"{n} день","duration_few":"{n} дня","duration_other":"{n} дней","edit_title":"Изменить","delete_title":"Удалить","err_both_dates":"Нужны обе даты!","err_end_before_start":"Дата выезда не может быть раньше даты въезда!","confirm_delete":"Удалить этот период пребывания?","remaining_title":"Осталось дней: {n}","link_title":"Поездки из ссылки","link_desc":"Они ещё не сохранены. Ваши собственные поездки в этом браузере не изменились.","link_save":"Сохранить к моим","link_close":"Показать мои","link_error_title":"Не удалось прочитать ссылку","link_error_desc":"Проверьте эту часть: «{part}». Даты должны быть в формате ГГГГ-ММ-ДД, выезд не раньше въезда."}};</script>
     <script src="/assets/calc.js"></script>
     <script>
 

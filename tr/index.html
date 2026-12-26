@@ -272,6 +272,9 @@
                             </div>
                         </div>
 
+                        <!-- Trips that came in the address (assets/calc.js fills and shows it) -->
+                        <div class="link-banner" id="link-banner" hidden></div>
+
                         <!-- Embedded form container: hidden by default, expandable -->
                         <div class="add-stay-form-container" id="form-card" style="display: none;">
                             <h4 id="form-title" data-i18n="form_title_add">
@@ -324,6 +327,9 @@
 
             <p class="reveal" style="text-align: center; margin-top: 40px;">
                 <a href="schengen-calculator.html" style="color: var(--primary); font-weight: 600;" data-i18n="calc_page_link">Kullanım ipuçlarıyla tam sayfa hesaplayıcıyı açın →</a>
+            </p>
+            <p class="reveal" style="text-align: center; margin-top: 12px;">
+                <a href="/tr/ees-days-left.html" style="color: var(--primary); font-weight: 600;" data-i18n="ees_link">Günlerinizi AB sitesinde (EES) kontrol edin →</a>
             </p>
         </div>
     </section>
@@ -718,7 +724,7 @@
     </footer>
 
     <!-- Scripts -->
-    <script>window.CALC_L10N = {"locale":"tr-TR","months":["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"],"weekdays":["Pt","Sa","Ça","Pe","Cu","Ct","Pz"],"strings":{"form_add_title":"Yeni kalış ekle","form_edit_title":"Kalışı düzenle","btn_add":"Kalış ekle","btn_save":"Değişiklikleri kaydet","btn_close":"Kapat","window_prefix":"Kayan pencere","status_over":"Limit aşıldı!","status_over_desc":"Süre aşımı! Bu kayan pencerede izin verilen 90 günü aştınız!","status_warn":"Uyarı","status_warn_desc":"Schengen bölgesindeki 90 günlük limitinize yaklaşıyorsunuz!","status_safe":"Güvenli","status_safe_desc":"Seyahatleriniz için bolca gününüz var.","trips_one":"seyahat","trips_other":"seyahat","empty_title":"Henüz seyahat eklenmedi","empty_desc":"Takibe başlamak için ilk kalışınızı ekleyin.","trip_default_name":"Seyahat","duration_one":"{n} gün","duration_other":"{n} gün","edit_title":"Kalışı düzenle","delete_title":"Kalışı sil","err_both_dates":"Her iki tarih de zorunludur!","err_end_before_start":"Çıkış tarihi giriş tarihinden önce olamaz!","confirm_delete":"Bu kalış dönemini silmek istediğinizden emin misiniz?","remaining_title":"Kalan gün: {n}"}};</script>
+    <script>window.CALC_L10N = {"locale":"tr-TR","months":["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"],"weekdays":["Pt","Sa","Ça","Pe","Cu","Ct","Pz"],"strings":{"form_add_title":"Yeni kalış ekle","form_edit_title":"Kalışı düzenle","btn_add":"Kalış ekle","btn_save":"Değişiklikleri kaydet","btn_close":"Kapat","window_prefix":"Kayan pencere","status_over":"Limit aşıldı!","status_over_desc":"Süre aşımı! Bu kayan pencerede izin verilen 90 günü aştınız!","status_warn":"Uyarı","status_warn_desc":"Schengen bölgesindeki 90 günlük limitinize yaklaşıyorsunuz!","status_safe":"Güvenli","status_safe_desc":"Seyahatleriniz için bolca gününüz var.","trips_one":"seyahat","trips_other":"seyahat","empty_title":"Henüz seyahat eklenmedi","empty_desc":"Takibe başlamak için ilk kalışınızı ekleyin.","trip_default_name":"Seyahat","duration_one":"{n} gün","duration_other":"{n} gün","edit_title":"Kalışı düzenle","delete_title":"Kalışı sil","err_both_dates":"Her iki tarih de zorunludur!","err_end_before_start":"Çıkış tarihi giriş tarihinden önce olamaz!","confirm_delete":"Bu kalış dönemini silmek istediğinizden emin misiniz?","remaining_title":"Kalan gün: {n}","link_title":"Bağlantıdaki seyahatler","link_desc":"Henüz kaydedilmediler. Bu tarayıcıdaki kendi seyahatleriniz değişmedi.","link_save":"Benimkilere kaydet","link_close":"Benimkileri göster","link_error_title":"Bağlantı okunamadı","link_error_desc":"Şu bölümü kontrol edin: “{part}”. Tarihler YYYY-AA-GG biçiminde olmalı, çıkış girişten önce olmamalıdır."}};</script>
     <script src="/assets/calc.js"></script>
     <script>
 

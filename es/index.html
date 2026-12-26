@@ -272,6 +272,9 @@
                             </div>
                         </div>
 
+                        <!-- Trips that came in the address (assets/calc.js fills and shows it) -->
+                        <div class="link-banner" id="link-banner" hidden></div>
+
                         <!-- Embedded form container: hidden by default, expandable -->
                         <div class="add-stay-form-container" id="form-card" style="display: none;">
                             <h4 id="form-title" data-i18n="form_title_add">
@@ -324,6 +327,9 @@
 
             <p class="reveal" style="text-align: center; margin-top: 40px;">
                 <a href="schengen-calculator.html" style="color: var(--primary); font-weight: 600;" data-i18n="calc_page_link">Abrir la calculadora a página completa con consejos de uso →</a>
+            </p>
+            <p class="reveal" style="text-align: center; margin-top: 12px;">
+                <a href="/es/ees-days-left.html" style="color: var(--primary); font-weight: 600;" data-i18n="ees_link">Consulta tus días en la web de la UE (EES) →</a>
             </p>
         </div>
     </section>
@@ -718,7 +724,7 @@
     </footer>
 
     <!-- Scripts -->
-    <script>window.CALC_L10N = {"locale":"es-ES","months":["Enero","Febrero","Marzo","Abril","Mayo","Junio","Julio","Agosto","Septiembre","Octubre","Noviembre","Diciembre"],"weekdays":["Lu","Ma","Mi","Ju","Vi","Sá","Do"],"strings":{"form_add_title":"Añadir una estancia","form_edit_title":"Editar estancia","btn_add":"Añadir estancia","btn_save":"Guardar cambios","btn_close":"Cerrar","window_prefix":"Ventana móvil","status_over":"¡Límite superado!","status_over_desc":"¡Estancia excedida! Has superado los 90 días permitidos en esta ventana móvil.","status_warn":"Atención","status_warn_desc":"¡Te acercas a tu límite de 90 días en la zona Schengen!","status_safe":"Seguro","status_safe_desc":"Te quedan muchos días para tus viajes.","trips_one":"viaje","trips_other":"viajes","empty_title":"Aún no hay viajes","empty_desc":"Añade tu primera estancia para empezar el recuento.","trip_default_name":"Viaje","duration_one":"{n} día","duration_other":"{n} días","edit_title":"Editar estancia","delete_title":"Eliminar estancia","err_both_dates":"¡Las dos fechas son obligatorias!","err_end_before_start":"¡La fecha de salida no puede ser anterior a la de entrada!","confirm_delete":"¿Seguro que quieres eliminar este periodo de estancia?","remaining_title":"Días restantes: {n}"},"monthYear":"{month} de {year}"};</script>
+    <script>window.CALC_L10N = {"locale":"es-ES","months":["Enero","Febrero","Marzo","Abril","Mayo","Junio","Julio","Agosto","Septiembre","Octubre","Noviembre","Diciembre"],"weekdays":["Lu","Ma","Mi","Ju","Vi","Sá","Do"],"strings":{"form_add_title":"Añadir una estancia","form_edit_title":"Editar estancia","btn_add":"Añadir estancia","btn_save":"Guardar cambios","btn_close":"Cerrar","window_prefix":"Ventana móvil","status_over":"¡Límite superado!","status_over_desc":"¡Estancia excedida! Has superado los 90 días permitidos en esta ventana móvil.","status_warn":"Atención","status_warn_desc":"¡Te acercas a tu límite de 90 días en la zona Schengen!","status_safe":"Seguro","status_safe_desc":"Te quedan muchos días para tus viajes.","trips_one":"viaje","trips_other":"viajes","empty_title":"Aún no hay viajes","empty_desc":"Añade tu primera estancia para empezar el recuento.","trip_default_name":"Viaje","duration_one":"{n} día","duration_other":"{n} días","edit_title":"Editar estancia","delete_title":"Eliminar estancia","err_both_dates":"¡Las dos fechas son obligatorias!","err_end_before_start":"¡La fecha de salida no puede ser anterior a la de entrada!","confirm_delete":"¿Seguro que quieres eliminar este periodo de estancia?","remaining_title":"Días restantes: {n}","link_title":"Viajes del enlace","link_desc":"Aún no están guardados. Tus propios viajes en este navegador no han cambiado.","link_save":"Guardar con los míos","link_close":"Ver los míos","link_error_title":"No se pudo leer el enlace","link_error_desc":"Revisa esta parte: «{part}». Las fechas deben tener el formato AAAA-MM-DD y la salida no puede ser anterior a la entrada."},"monthYear":"{month} de {year}"};</script>
     <script src="/assets/calc.js"></script>
     <script>
 

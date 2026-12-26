@@ -10,6 +10,10 @@
       "description": "Schengen 90/180 günlerinizi çevrimiçi hesaplayın — kayıt yok, kurulum yok. Giriş ve çıkış tarihlerini ekleyin; geçmiş veya gelecek herhangi bir tarihte kullanılan ve kalan günleri görün. Seyahatleriniz tarayıcınızda kalır.",
       "og_description": "Schengen 90/180 günlerinizi çevrimiçi hesaplayın — kayıt yok, kurulum yok. Kalışlarınızı ekleyin ve herhangi bir tarihte kalan günleri görün. Seyahatleriniz tarayıcınızda kalır.",
       "app_name": "Ücretsiz Çevrimiçi Schengen Hesaplayıcı"
+    },
+    "ees": {
+      "title": "EES'e göre kaç Schengen gününüz kaldı? Nasıl kontrol edilir",
+      "description": "Kalan Schengen günlerinizi AB'nin resmî sitesinde Giriş/Çıkış Sistemi (EES) üzerinden nasıl kontrol edeceğinizi öğrenin: hangi bilgiler gerekir, hangi seyahatler sayılır ve sonraki seyahat nasıl planlanır."
     }
   },
   "common": {
@@ -18,6 +22,7 @@
     "btn_apple_soon": "İndirin:",
     "footer_contact": "Destek",
     "footer_privacy": "Gizlilik Politikası",
+    "ees_link": "Günlerinizi AB sitesinde (EES) kontrol edin →",
     "footer_terms": "Kullanım Koşulları",
     "dash_header": "Kalış hakkınız",
     "days_left_lbl": "Kalan",
@@ -157,6 +162,30 @@
     "cta_subtitle": "Ücretsiz mobil uygulama aynı 90/180 günlerini otomatik takip eder — hatırlatıcılar, aile profilleri ve tam çevrimdışı modla.",
     "cta_home_link": "Uygulama hakkında daha fazlası — özellikler, yorumlar ve video anlatım"
   },
+  "ees": {
+    "nav_calc": "Hesaplayıcı",
+    "nav_app": "Mobil uygulama",
+    "nav_ees": "EES kontrolü",
+    "page_title": "EES'e göre kaç Schengen gününüz kaldı",
+    "page_sub": "EES, pasaport damgalarının yerine giriş ve çıkışları kaydeden AB sistemidir. Kalan günlerinizi AB'nin resmî sitesinde kontrol edebilirsiniz.",
+    "check_title": "Nasıl kontrol edilir",
+    "check_1": "Sınırdan geçerken kullandığınız pasaportu hazırlayın.",
+    "check_2": "AB'nin resmî sayfasını açın; belgenin türünü ve numarasını, belgeyi veren ülkeyi ve gideceğiniz ülkeyi girin.",
+    "check_3": "İsterseniz giriş ve çıkış tarihlerini ekleyin. Eklemezseniz site bugünün tarihini kullanır.",
+    "btn_official": "AB sitesini aç",
+    "check_note": "Pasaport bilgilerinizi yalnızca AB sitesinde girersiniz. Biz bunları görmeyiz.",
+    "counts_title": "AB sitesi neleri sayar",
+    "counts_desc": "Yalnızca 10 Nisan 2026'da veya daha sonra başlayan seyahatleri.",
+    "not_title": "EES'te kimler yer almaz",
+    "not_1": "AB ülkeleri, İzlanda, Lihtenştayn, Norveç ve İsviçre vatandaşları.",
+    "not_2": "EES kullanan bir ülkenin oturma iznine veya uzun süreli vizesine sahip kişiler.",
+    "plan_title": "Sonraki seyahatinizi mi planlıyorsunuz?",
+    "plan_desc": "Hesaplayıcı, ileri tarihli herhangi bir gün için kalan günleri gösterir. Geçmiş ve planlanan seyahatlerinizi ekleyin, günleri 90/180 kuralına göre saysın.",
+    "btn_calc": "Günlerimi hesapla",
+    "cta_title": "Seyahatleriniz hep elinizin altında",
+    "cta_subtitle": "Ücretsiz mobil uygulama aynı 90/180 günlerini otomatik takip eder — hatırlatıcılar, aile profilleri ve tam çevrimdışı modla.",
+    "cta_home_link": "Uygulama hakkında daha fazlası — özellikler, yorumlar ve video anlatım"
+  },
   "calc": {
     "months": ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"],
     "weekdays": ["Pt", "Sa", "Ça", "Pe", "Cu", "Ct", "Pz"],
@@ -185,7 +214,13 @@
       "err_both_dates": "Her iki tarih de zorunludur!",
       "err_end_before_start": "Çıkış tarihi giriş tarihinden önce olamaz!",
       "confirm_delete": "Bu kalış dönemini silmek istediğinizden emin misiniz?",
-      "remaining_title": "Kalan gün: {n}"
+      "remaining_title": "Kalan gün: {n}",
+      "link_title": "Bağlantıdaki seyahatler",
+      "link_desc": "Henüz kaydedilmediler. Bu tarayıcıdaki kendi seyahatleriniz değişmedi.",
+      "link_save": "Benimkilere kaydet",
+      "link_close": "Benimkileri göster",
+      "link_error_title": "Bağlantı okunamadı",
+      "link_error_desc": "Şu bölümü kontrol edin: “{part}”. Tarihler YYYY-AA-GG biçiminde olmalı, çıkış girişten önce olmamalıdır."
     }
   }
 }

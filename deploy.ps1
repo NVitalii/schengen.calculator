@@ -6,7 +6,7 @@
 #
 # Requires: terraform state in infra/ (for outputs), aws CLI with credentials.
 #
-# index.html, schengen-calculator.html, the language folders and sitemap.xml
+# index.html, schengen-calculator.html, ees-days-left.html, the language folders and sitemap.xml
 # are BUILT files (src/pages + src/i18n -> `bash tool/build.sh`). This script
 # does not build them; it refuses to publish pages that differ from what the
 # generator would write now.
@@ -70,6 +70,7 @@ if ($site.directoryIndex) {
 
 $rootFiles = @(
   'index.html', 'privacy.html', 'terms.html', 'schengen-calculator.html',
+  'ees-days-left.html',
   'llms.txt', 'robots.txt', 'sitemap.xml', 'favicon.png'
 )
 foreach ($f in $rootFiles) {
